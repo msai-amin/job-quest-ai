@@ -1,0 +1,232 @@
+[
+  {
+    "id": "job_001",
+    "title": "Senior Python Developer",
+    "company": "TechCorp Inc.",
+    "location": {
+      "type": "hybrid",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "US"
+    },
+    "posted_at": "2024-01-15T10:00:00Z",
+    "salary": {
+      "min": 120000,
+      "max": 180000,
+      "currency": "USD",
+      "period": "yearly"
+    },
+    "requirements": [
+      "5+ years of Python development experience",
+      "Strong knowledge of Django and Flask frameworks",
+      "Experience with cloud platforms (AWS, Azure, or GCP)",
+      "Knowledge of containerization (Docker, Kubernetes)",
+      "Experience with microservices architecture",
+      "Strong understanding of database design and SQL",
+      "Experience with CI/CD pipelines",
+      "Excellent problem-solving and communication skills"
+    ],
+    "nice_to_have": [
+      "Experience with React or Vue.js",
+      "Knowledge of machine learning libraries",
+      "Experience with GraphQL",
+      "Familiarity with DevOps practices",
+      "Experience with event-driven architectures"
+    ],
+    "description": "We are looking for a Senior Python Developer to join our growing engineering team. You will be responsible for designing, developing, and maintaining scalable web applications and APIs. You'll work closely with cross-functional teams to deliver high-quality software solutions that meet business requirements. The ideal candidate will have strong Python skills, experience with modern web frameworks, and a passion for clean, maintainable code.",
+    "skills": {
+      "core": ["Python", "SQL", "Git", "Linux"],
+      "frameworks": ["Django", "Flask", "FastAPI", "SQLAlchemy"],
+      "cloud": ["AWS", "Docker", "Kubernetes", "Terraform"],
+      "tools": ["VS Code", "Postman", "Jira", "Jenkins"],
+      "soft_skills": ["Team Leadership", "Problem Solving", "Communication"]
+    },
+    "seniority": "senior",
+    "industry": "Technology",
+    "employment_type": "full-time"
+  },
+  {
+    "id": "job_002",
+    "title": "Full Stack JavaScript Developer",
+    "company": "StartupXYZ",
+    "location": {
+      "type": "remote",
+      "city": null,
+      "state": null,
+      "country": "US"
+    },
+    "posted_at": "2024-01-20T14:30:00Z",
+    "salary": {
+      "min": 90000,
+      "max": 130000,
+      "currency": "USD",
+      "period": "yearly"
+    },
+    "requirements": [
+      "3+ years of JavaScript development experience",
+      "Proficiency in React.js and Node.js",
+      "Experience with modern ES6+ features",
+      "Knowledge of HTML5, CSS3, and responsive design",
+      "Experience with RESTful APIs and GraphQL",
+      "Familiarity with version control systems (Git)",
+      "Understanding of web performance optimization",
+      "Strong debugging and problem-solving skills"
+    ],
+    "nice_to_have": [
+      "Experience with TypeScript",
+      "Knowledge of Next.js or Nuxt.js",
+      "Experience with testing frameworks (Jest, Cypress)",
+      "Familiarity with cloud platforms",
+      "Experience with serverless architectures"
+    ],
+    "description": "Join our dynamic startup team as a Full Stack JavaScript Developer! You'll be building cutting-edge web applications from the ground up, working with modern technologies and best practices. This role offers the opportunity to make a significant impact on our product and company culture. We're looking for someone who is passionate about clean code, user experience, and continuous learning.",
+    "skills": {
+      "core": ["JavaScript", "HTML", "CSS", "Git"],
+      "frameworks": ["React", "Node.js", "Express", "Next.js"],
+      "cloud": ["Vercel", "Netlify", "AWS Lambda"],
+      "tools": ["VS Code", "Chrome DevTools", "Postman", "Figma"],
+      "soft_skills": ["Creativity", "Adaptability", "Fast Learning"]
+    },
+    "seniority": "mid",
+    "industry": "Technology",
+    "employment_type": "full-time"
+  },
+  {
+    "id": "job_003",
+    "title": "DevOps Engineer",
+    "company": "Enterprise Solutions Ltd.",
+    "location": {
+      "type": "onsite",
+      "city": "New York",
+      "state": "NY",
+      "country": "US"
+    },
+    "posted_at": "2024-01-18T09:15:00Z",
+    "salary": {
+      "min": 110000,
+      "max": 160000,
+      "currency": "USD",
+      "period": "yearly"
+    },
+    "requirements": [
+      "4+ years of DevOps or infrastructure experience",
+      "Strong knowledge of Linux systems administration",
+      "Experience with containerization (Docker, Kubernetes)",
+      "Proficiency in infrastructure as code (Terraform, CloudFormation)",
+      "Experience with CI/CD tools (Jenkins, GitLab CI, GitHub Actions)",
+      "Knowledge of cloud platforms (AWS, Azure, or GCP)",
+      "Experience with monitoring and logging tools",
+      "Strong scripting skills (Python, Bash, or PowerShell)"
+    ],
+    "nice_to_have": [
+      "Experience with service mesh technologies",
+      "Knowledge of security best practices",
+      "Experience with database administration",
+      "Familiarity with microservices architecture",
+      "Certifications in cloud platforms"
+    ],
+    "description": "We are seeking a DevOps Engineer to join our infrastructure team. You will be responsible for designing, implementing, and maintaining our cloud infrastructure and deployment pipelines. This role involves working with development teams to automate deployment processes, optimize system performance, and ensure high availability of our services. The ideal candidate will have strong technical skills and a passion for automation and efficiency.",
+    "skills": {
+      "core": ["Linux", "Python", "Bash", "Git"],
+      "frameworks": ["Terraform", "Ansible", "Helm", "ArgoCD"],
+      "cloud": ["AWS", "Azure", "GCP", "Kubernetes"],
+      "tools": ["Docker", "Jenkins", "Prometheus", "Grafana"],
+      "soft_skills": ["System Thinking", "Problem Solving", "Collaboration"]
+    },
+    "seniority": "senior",
+    "industry": "Technology",
+    "employment_type": "full-time"
+  },
+  {
+    "id": "job_004",
+    "title": "Junior Data Scientist",
+    "company": "DataInsights Corp.",
+    "location": {
+      "type": "hybrid",
+      "city": "Austin",
+      "state": "TX",
+      "country": "US"
+    },
+    "posted_at": "2024-01-22T11:45:00Z",
+    "salary": {
+      "min": 70000,
+      "max": 95000,
+      "currency": "USD",
+      "period": "yearly"
+    },
+    "requirements": [
+      "Bachelor's degree in Computer Science, Statistics, or related field",
+      "1-2 years of experience with Python programming",
+      "Knowledge of data manipulation libraries (Pandas, NumPy)",
+      "Experience with data visualization tools (Matplotlib, Seaborn)",
+      "Basic understanding of machine learning concepts",
+      "Familiarity with SQL and database systems",
+      "Strong analytical and problem-solving skills",
+      "Excellent communication and teamwork abilities"
+    ],
+    "nice_to_have": [
+      "Experience with Jupyter notebooks",
+      "Knowledge of statistical analysis",
+      "Familiarity with cloud platforms",
+      "Experience with version control systems",
+      "Knowledge of big data technologies"
+    ],
+    "description": "Join our data science team as a Junior Data Scientist! You'll work on exciting projects involving data analysis, machine learning, and business intelligence. This role is perfect for someone who is passionate about data and wants to grow their skills in a collaborative environment. You'll work closely with senior data scientists and business stakeholders to extract insights from data and build predictive models.",
+    "skills": {
+      "core": ["Python", "SQL", "Statistics", "Mathematics"],
+      "frameworks": ["Pandas", "NumPy", "Scikit-learn", "Matplotlib"],
+      "cloud": ["AWS", "Google Colab", "Jupyter"],
+      "tools": ["Jupyter Notebook", "Git", "Tableau", "Excel"],
+      "soft_skills": ["Analytical Thinking", "Curiosity", "Learning Ability"]
+    },
+    "seniority": "junior",
+    "industry": "Technology",
+    "employment_type": "full-time"
+  },
+  {
+    "id": "job_005",
+    "title": "Frontend Team Lead",
+    "company": "WebCraft Studios",
+    "location": {
+      "type": "remote",
+      "city": null,
+      "state": null,
+      "country": "US"
+    },
+    "posted_at": "2024-01-16T16:20:00Z",
+    "salary": {
+      "min": 130000,
+      "max": 190000,
+      "currency": "USD",
+      "period": "yearly"
+    },
+    "requirements": [
+      "6+ years of frontend development experience",
+      "Strong leadership and team management skills",
+      "Expert-level knowledge of React, Vue.js, or Angular",
+      "Experience with modern CSS frameworks and preprocessors",
+      "Knowledge of web performance optimization techniques",
+      "Experience with build tools and bundlers (Webpack, Vite)",
+      "Strong understanding of web accessibility standards",
+      "Experience with testing frameworks and methodologies"
+    ],
+    "nice_to_have": [
+      "Experience with TypeScript",
+      "Knowledge of design systems",
+      "Experience with micro-frontends",
+      "Familiarity with backend technologies",
+      "Experience with agile methodologies"
+    ],
+    "description": "We are looking for a Frontend Team Lead to guide our talented frontend development team. You will be responsible for technical leadership, code quality, and team growth. This role involves mentoring developers, making architectural decisions, and collaborating with product and design teams. The ideal candidate will have strong technical skills, leadership experience, and a passion for creating exceptional user experiences.",
+    "skills": {
+      "core": ["JavaScript", "HTML", "CSS", "TypeScript"],
+      "frameworks": ["React", "Vue.js", "Angular", "Next.js"],
+      "cloud": ["Vercel", "Netlify", "AWS S3"],
+      "tools": ["VS Code", "Figma", "Storybook", "Jest"],
+      "soft_skills": ["Leadership", "Mentoring", "Communication", "Decision Making"]
+    },
+    "seniority": "lead",
+    "industry": "Technology",
+    "employment_type": "full-time"
+  }
+]
